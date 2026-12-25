@@ -1,0 +1,30 @@
+@prefix ui:     <http://lv2plug.in/ns/extensions/ui#> .
+@prefix zyngui: <http://zynthian.org/ns/lv2/zyngui#> .
+
+<urn:dragonfly:early> ui:ui <http://zynthian.org/plugins/zyngui/user/dragonfly#dragonfly_early_reflections> .
+<http://zynthian.org/plugins/zyngui/user/dragonfly#dragonfly_early_reflections>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_dragonfly_early_reflections.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_dragonfly_early_reflections.html> .
+
+<https://github.com/michaelwillis/dragonfly-reverb> ui:ui <http://zynthian.org/plugins/zyngui/user/dragonfly#dragonfly_hall_reverb> .
+<http://zynthian.org/plugins/zyngui/user/dragonfly#dragonfly_hall_reverb>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_dragonfly_hall_reverb.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_dragonfly_hall_reverb.html> .
+
+<urn:dragonfly:plate> ui:ui <http://zynthian.org/plugins/zyngui/user/dragonfly#dragonfly_plate_reverb> .
+<http://zynthian.org/plugins/zyngui/user/dragonfly#dragonfly_plate_reverb>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_dragonfly_plate_reverb.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_dragonfly_plate_reverb.html> .
+
+<urn:dragonfly:room> ui:ui <http://zynthian.org/plugins/zyngui/user/dragonfly#dragonfly_room_reverb> .
+<http://zynthian.org/plugins/zyngui/user/dragonfly#dragonfly_room_reverb>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_dragonfly_room_reverb.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_dragonfly_room_reverb.html> .
